@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Chatbot Widget - Improved Demo v2</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+        }
+        
+        .demo-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .demo-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .demo-header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .demo-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .demo-content {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .demo-content h2 {
+            margin-top: 0;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        
+        .demo-content p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .feature-card h3 {
+            margin-top: 0;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        
+        .feature-card p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        .cta-section {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            margin: 0 10px;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        
+        .status-info {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            font-family: monospace;
+            font-size: 14px;
+            z-index: 9999;
+        }
+        
+        .status-info h4 {
+            margin: 0 0 10px 0;
+            color: #4CAF50;
+        }
+        
+        .status-info p {
+            margin: 5px 0;
+        }
+        
+        .changelog {
+            background: rgba(76, 175, 80, 0.2);
+            border: 1px solid rgba(76, 175, 80, 0.5);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        
+        .changelog h3 {
+            color: #4CAF50;
+            margin-top: 0;
+        }
+        
+        .changelog ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .changelog li {
+            margin: 10px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .changelog li:before {
+            content: "✅";
+            position: absolute;
+            left: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .demo-header h1 {
+                font-size: 2rem;
+            }
+            
+            .demo-content {
+                padding: 20px;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .status-info {
+                position: relative;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="status-info">
+        <h4>🚀 Widget Status</h4>
+        <p><strong>Version:</strong> v2.0 - Enhanced</p>
+        <p><strong>Width:</strong> 450px (increased)</p>
+        <p><strong>Toggle:</strong> Completely hidden when expanded</p>
+        <p><strong>Spacing:</strong> No bottom spacing issue</p>
+    </div>
+
+    <div class="demo-container">
+        <div class="demo-header">
+            <h1>🤖 Nexus AI Chatbot</h1>
+            <p>Experience the next generation of AI-powered customer support with our enhanced universal chatbot widget. Now with improved UX and wider chat area!</p>
+        </div>
+
+        <div class="demo-content">
+            <h2>🎯 Enhanced Features</h2>
+            <p>Our chatbot widget has been improved based on user feedback to provide a better conversation experience.</p>
+            
+            <div class="changelog">
+                <h3>🆕 Latest Improvements (v2.0)</h3>
+                <ul>
+                    <li>Increased chatbot width from 420px to 450px for better readability</li>
+                    <li>Toggle button completely disappears when chat is expanded (no spacing issues)</li>
+                    <li>Improved positioning logic to handle the new width</li>
+                    <li>Enhanced mobile responsiveness</li>
+                    <li>Better visual hierarchy and user experience</li>
+                </ul>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>🎨 Enhanced UI/UX</h3>
+                    <p>Wider chat interface with improved spacing and no visual glitches when expanding/collapsing.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>📱 Mobile Optimized</h3>
+                    <p>Responsive design that works perfectly on all devices with intelligent viewport handling.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>🚀 Universal Integration</h3>
+                    <p>Works on any website with just 2-3 lines of code. No dependencies, no conflicts.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>🤖 AI Powered</h3>
+                    <p>Connected to Nexus AI API for intelligent, context-aware conversations.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>⚡ Performance</h3>
+                    <p>Lightweight, fast-loading widget that won't slow down your website.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3>🎛️ Customizable</h3>
+                    <p>Multiple positioning options, themes, and configuration settings available.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>🚀 Test the Enhanced Widget</h2>
+            <p>Click the chat button in the bottom-right corner to see the improvements in action!</p>
+            <p><strong>Notice:</strong> The toggle button now completely disappears when expanded, and the chat area is wider for better conversation flow.</p>
+            
+            <div style="margin-top: 30px;">
+                <a href="#" class="cta-button" onclick="if(window.NexusChatbot?.widget) window.NexusChatbot.widget.open(); return false;">
+                    💬 Open Chat
+                </a>
+                <a href="#" class="cta-button" onclick="if(window.NexusChatbot?.widget) window.NexusChatbot.widget.close(); return false;">
+                    ✕ Close Chat
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nexus Chatbot Widget Integration -->
+    <script>
+        // Configuration for the chatbot
+        window.nexusChatbotConfig = {
+            position: 'bottom-right',
+            theme: 'default',
+            autoOpen: false,
+            welcomeMessage: "Hello! I'm your enhanced Nexus AI assistant. Notice my improved width and clean toggle behavior! How can I help you today?"
+        };
+    </script>
+    <script src="./nexus-chatbot-widget.js"></script>
+
+    <script>
+        // Add some interactive functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🤖 Nexus Chatbot Widget v2.0 loaded successfully!');
+            console.log('Improvements: 450px width, hidden toggle when expanded, no spacing issues');
+            
+            // Update status info after widget loads
+            setTimeout(() => {
+                const statusInfo = document.querySelector('.status-info');
+                statusInfo.innerHTML += '<p><strong>Status:</strong> <span style="color: #4CAF50;">✅ Loaded & Ready</span></p>';
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
